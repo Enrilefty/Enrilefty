@@ -13,4 +13,4 @@ At the AI Commerce Gallery hackathon, I worked on Haggler to explore what happen
 ## More projects
 
 - **Museum Guide** was a Northeastern e-NABLE team project. The prototype uses printed markers and audio to help visitors explore a sample gallery. [Try the demo](https://enable-museum-guide.netlify.app/)
-- **Stagecraft** is a marketplace prototype that lets you browse listings, preview tracks, and explore creator storefronts.
+- **Stagecraft** is a marketplace prototype that lets you browse listings, preview tracks, and explore creator storefronts. [Try the demo](https://stagecraft-mvp.netlify.app/)
