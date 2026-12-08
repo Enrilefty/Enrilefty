@@ -1,17 +1,16 @@
 # Enri Oseguera
 
-I’m a Northeastern University student in Oakland. I run EnriLeads and build prototypes for problems I see in local businesses and on campus. [EnriLeads](https://enrileads.com/)
+I’m a Northeastern University student in Oakland. I build AI prototypes and run EnriLeads. [EnriLeads](https://enrileads.com/)
 
-## Selected projects
+## Haggler | Featured project
 
-### Haggler
+**An AI agent that shops for auto repairs on the driver’s behalf.**
 
-At the AI Commerce Gallery hackathon, I worked on a prototype that uses AI agents to compare auto repair quotes from damage photos. Shop owners can approve exceptions in Slack. [Source code](https://github.com/Enrilefty/haggler) · [Watch the hackathon demo](https://youtu.be/es1nxIAUWlI)
+At the AI Commerce Gallery hackathon, I worked on Haggler to explore what happens when agents negotiate instead of just answering questions. The driver submits damage photos, shop agents compare repair options, and a shop owner can review exceptions in Slack. The driver makes the final choice.
 
-### Museum Guide
+[Read the Haggler case study](haggler.md)
 
-For a Northeastern e-NABLE team project, I worked on a phone-based accessibility prototype that reads printed markers and speaks exhibit descriptions and route instructions. The demo uses a sample gallery. [Try the museum guide](https://enable-museum-guide.netlify.app/)
+## More projects
 
-### Stagecraft
-
-I built a marketplace prototype for independent music creators to showcase beats and services. The demo lets you browse listings, preview tracks, and explore storefronts. [Explore the Stagecraft demo](https://stagecraft-mvp.netlify.app/)
+- **Museum Guide** was a Northeastern e-NABLE team project. The prototype uses printed markers and audio to help visitors explore a sample gallery. [Try the demo](https://enable-museum-guide.netlify.app/)
+- **Stagecraft** is a marketplace prototype that lets you browse listings, preview tracks, and explore creator storefronts. [Try the demo](https://stagecraft-mvp.netlify.app/)
