@@ -1,17 +1,21 @@
 # Enri Oseguera
 
-I’m a Northeastern University student in Oakland. I build AI prototypes and run EnriLeads. [EnriLeads](https://enrileads.com/)
+I build developer tools and AI prototypes. I also run [EnriLeads](https://enrileads.com/).
 
-## Haggler | Featured project
+## Open source
 
-**An AI agent that shops for auto repairs on the driver’s behalf.**
+| Library | What it does |
+| --- | --- |
+| [AI Spending Guard](https://github.com/Enrilefty/ai-spending-guard) | Reserve a budget before an AI request, settle the cost afterward and block requests that would exceed the cap. [Try the $5 demo](https://github.com/Enrilefty/ai-spending-guard/blob/main/examples/demo.mjs). |
+| [Waveform Peaks](https://github.com/Enrilefty/waveform-peaks) | Turn audio samples into normalized peaks for a waveform display and validate the saved data. [See the example](https://github.com/Enrilefty/waveform-peaks/blob/main/examples/demo.mjs). |
 
-At the AI Commerce Gallery hackathon, I worked on Haggler to explore what happens when agents negotiate instead of just answering questions. The driver submits damage photos, shop agents compare repair options, and a shop owner can review exceptions in Slack. The driver makes the final choice.
+Both TypeScript libraries use the MIT license and have zero runtime dependencies.
 
-[Read the Haggler case study](haggler.md)
+## Selected projects
 
-## More projects
-
-- **TrialTwin** is a prototype I co-built at the Codex Community Hack Night. It searches ClinicalTrials.gov for possible trial matches and creates a PDF shortlist to discuss with a clinician. [View the project](https://github.com/Enrilefty/trialtwin)
-- **Museum Guide** was a Northeastern e-NABLE team project. The prototype uses printed markers and audio to help visitors explore a sample gallery. [Try the demo](https://enable-museum-guide.netlify.app/)
-- **Stagecraft** is a marketplace prototype that lets you browse listings, preview tracks, and explore creator storefronts. [Try the demo](https://stagecraft-mvp.netlify.app/)
+- [Haggler](haggler.md) compares repair quotes through negotiating agents. I worked on it with a team at the AI Commerce Gallery hackathon. The driver makes the final choice.
+- [Campaign Relay](https://github.com/Enrilefty/campaign-relay) updates marketing assets when a claim changes and resumes interrupted work.
+- [Counteroffer](https://github.com/Enrilefty/counteroffer-app) lets freelance bidders negotiate a job in real time. The [Codex prototype](https://github.com/Enrilefty/counteroffer-codex) includes a shared bidding room.
+- [TrialTwin](https://github.com/Enrilefty/trialtwin) searches ClinicalTrials.gov and prepares a shortlist for a conversation with a clinician. I co-built the prototype at Codex Community Hack Night.
+- [Museum Guide](https://enable-museum-guide.netlify.app/) uses printed markers and audio to guide visitors through a sample gallery. I worked on this with the Northeastern e-NABLE team.
+- [Stagecraft](https://stagecraft-mvp.netlify.app/) is a marketplace demo with track previews and creator storefronts.
